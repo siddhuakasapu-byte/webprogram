@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Single Product Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+    }
+
+    header {
+      text-align: center;
+      padding: 1rem;
+      background: #222;
+      color: #fff;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 1.5rem;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      display: flex;
+      gap: 2rem;
+    }
+
+    .product-image {
+      flex: 1;
+    }
+
+    .product-image img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .product-details {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .price {
+      font-size: 1.5rem;
+      color: #e63946;
+      font-weight: bold;
+    }
+
+    .buy-btn {
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 4px;
+      background: #1d3557;
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      width: fit-content;
+    }
+
+    /* basic responsiveness with media query */
+    @media (max-width: 600px) {
+      main {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Smart Watch Pro</h1>
+  </header>
+
+  <main>
+    <section class="product-image">
+      <img src="watch.jpg" alt="Smart Watch">
+    </section>
+
+    <section class="product-details">
+      <h2>Smart Watch Pro</h2>
+      <p class="price">₹4,999</p>
+      <p>
+        Lightweight smart watch with heart‑rate monitor, step counter and
+        7‑day battery life. Perfect for daily fitness tracking.
+      </p>
+      <button class="buy-btn">Buy Now</button>
+    </section>
+  </main>
+</body>
+</html>
